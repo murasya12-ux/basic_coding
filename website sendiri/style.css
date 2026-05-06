@@ -1,0 +1,49 @@
+    .gallery 
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .image 
+    {
+        position: relative;
+        margin: 0 -50px;
+        z-index: 1;
+        transition: .3s;
+    }
+
+    .image img 
+    {
+        width: 240px;
+        height: auto;
+        box-shadow: 0px 6px 20px; rgba(0,0,0,0,2);
+    }
+
+    .image:hover 
+    {
+        transform: translate(-20px)
+        z-index: 2;
+    }
+
+    .image:hover
+    {
+        box-shadow: 0px 8px 30px; rgba(0,0,0,0,3);
+    }
+
+    body
+        {
+            background-color: blueviolet;
+            color: blue;
+        }
+    
+        #myheader
+            {
+                text-align: center;
+                background-color: whitesmoke;
+                color: aquamarine;
+                font-size: 500px;
+                text-transform: uppercase;
+                -webkit-text-stroke: 5px black;
+                padding: 25%;
+            }
